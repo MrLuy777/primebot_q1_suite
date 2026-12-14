@@ -1,0 +1,46 @@
+# Python / C++ / ROS2 / Robotics artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+install/
+log/
+CMakeFiles/
+CMakeCache.txt
+
+# Model weights, checkpoints & large simulation artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.plan
+*.npz
+*.pkl
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.avi
+*.gif
+
+# Keep directory placeholders & small config files
+!*.yaml
+!*.yml
+!*.json
+!*.xml
+!*.urdf
+!*.md
+!.gitkeep
+
+# Logs & temporary outputs
+logs/
+outputs/
+wandb/
+runs/
+.DS_Store

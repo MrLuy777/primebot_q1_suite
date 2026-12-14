@@ -1,0 +1,10 @@
+# 环境 D：Q1 真机推理与部署辅助 Python 依赖
+# 注意：
+# 1. ROS2（如 Humble）及其 Python 绑定（rclpy 等）请通过系统 apt/官方源安装，勿用 pip 覆盖
+# 2. Q1 官方 SDK / 通信消息包请按厂商文档安装
+# 3. 若使用 GPU 加速，请按真机板载算力/CUDA 版本安装 onnxruntime-gpu 或系统级 TensorRT
+
+numpy
+pyyaml
+onnxruntime
+psutil

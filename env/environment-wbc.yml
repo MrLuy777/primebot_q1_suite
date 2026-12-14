@@ -1,0 +1,21 @@
+# 环境 B：Model-based WBC 环境（Pinocchio + TSID + Crocoddyl）
+# 建议与 PyTorch/Isaac 训练环境隔离，通过 conda-forge 安装 C++ 绑定最稳定
+# 安装：conda env create -f env/environment-wbc.yml  (或 mamba env create -f env/environment-wbc.yml)
+
+name: q1_wbc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - pyyaml
+  - matplotlib
+  - pinocchio
+  - tsid
+  - crocoddyl
+  - hpp-fcl
+  - meshcat-python
+  - eiquadprog
+  - proxsuite
+  - pytest

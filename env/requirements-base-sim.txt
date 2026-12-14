@@ -1,0 +1,26 @@
+# 环境 A：基础 MuJoCo 仿真、运动学检查与离线评测依赖
+# 建议 Python 3.10（与 Ubuntu 22.04 / ROS2 Humble 及多数机器人库兼容）
+# 安装：pip install -r env/requirements-base-sim.txt
+
+# 物理仿真与可视化
+mujoco
+imageio
+imageio-ffmpeg
+
+# 数值计算与几何变换
+numpy
+scipy
+transforms3d
+
+# 配置、数据与评测
+pyyaml
+tqdm
+pandas
+matplotlib
+
+# 模型验证与推理测试（CPU/基础验证）
+onnx
+onnxruntime
+
+# 工程与测试
+pytest
